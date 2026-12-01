@@ -6,6 +6,10 @@ A university office runs on records. This app keeps them in one place: register 
 
 ![Overview](docs/screenshots/01-overview.png)
 
+## Watch it in 30 seconds
+
+[▶ Watch the 30-second video (with sound)](docs/media/UMS-30s.mp4)
+
 ## Download
 
 Go to **[Releases](../../releases/latest)** and pick your computer. Java is already inside these downloads, so there is nothing else to install.
