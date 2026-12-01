@@ -10,7 +10,7 @@ A university office runs on records. This app keeps them in one place: register 
 
 Press play (turn the sound on):
 
-https://github.com/user-attachments/assets/fa8a94c8-2257-470a-9273-4a501f3fca56
+https://github.com/user-attachments/assets/5ae24718-327b-4377-a57a-a37a0bd43d38
 
 ## Download
 
