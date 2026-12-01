@@ -1,0 +1,27 @@
+PASS  TC01  Register a student: they appear in the list
+PASS  TC02  Enroll in a full course -> CourseFullException
+PASS  TC03  Marks of 120 -> InvalidMarksException, not stored
+PASS  TC04  Same course twice -> DuplicateEnrollmentException
+PASS  TC05  Unknown ID -> StudentNotFoundException
+PASS  TC06  Save, restart, load: every record comes back
+PASS  TC07  Polymorphism: UG fee 15 credits x 5,000 = 75,000
+PASS  TC08  Polymorphism: PG fee 9 credits x 8,000 + 10,000 = 82,000
+PASS  TC09  Credit limit: UG 18 -> CreditLimitExceededException
+PASS  TC10  Credit limit: PG 12
+PASS  TC11  Grades: 80 -> A, 64 -> B-, 39 -> F (UG)
+PASS  TC12  Pass mark is polymorphic: 45 passes for UG, fails for PG
+PASS  TC13  GPA is credit-weighted
+PASS  TC14  Validation: empty name, bad email, taken ID
+PASS  TC15  Marks that aren't a number -> InvalidMarksException
+PASS  TC16  Update student details
+PASS  TC17  View students by program
+PASS  TC18  Drop a course frees the seat and the credits
+PASS  TC19  Remove student removes their enrollments
+PASS  TC20  Can't lower capacity below students enrolled
+PASS  TC21  Reportable interface: students and courses print reports
+PASS  TC22  Broken lines in a file are skipped, not fatal
+PASS  TC23  Abstract classes: Student variable holds UG and PG
+PASS  TC24  Enrollment marks are encapsulated (setter checks range)
+PASS  TC25  Background save writes the files (multithreading)
+
+25 passed, 0 failed

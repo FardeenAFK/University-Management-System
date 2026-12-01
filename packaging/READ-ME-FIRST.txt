@@ -1,0 +1,17 @@
+University Management System
+
+WINDOWS
+  Open the UMS folder and double-click UMS.exe
+  To show the guided demo, double-click Play-Demo.bat
+  If Windows shows "Windows protected your PC", click "More info", then "Run anyway".
+  (The app is not signed by Microsoft; it is safe to run.)
+
+MAC
+  Double-click UMS.app. The first time, right-click it and choose Open,
+  then click Open again (the app is not signed by Apple).
+  To show the guided demo, double-click "Play Demo.command".
+
+No Java installation is needed: Java is included inside the app.
+
+Your data is saved as plain text files in a folder called
+UniversityManagementSystem-Data in your home folder.

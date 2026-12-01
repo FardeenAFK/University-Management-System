@@ -1,0 +1,19 @@
+PASS  G01  Empty start shows the welcome card; sample button loads data
+PASS  G02  Register (UG) adds S009 and clears the form
+PASS  G03  Register with a bad email shows the error
+PASS  G04  Clicking a row opens it for editing; Save changes works
+PASS  G05  Program filter and search narrow the list
+PASS  G06  Create course; duplicate code is refused
+PASS  G07  Enroll twice gives fee 30,000; full and duplicate are refused
+PASS  G08  PG fee: 3 x 8,000 + 10,000 = 34,000
+PASS  G09  Drop selected course
+PASS  G10  Marks 120 refused; 84 gives grade A
+PASS  G11  Reports: transcript, class report, summary, copy
+PASS  G12  Search box: unknown ID error, real ID opens transcript
+PASS  G13  Every change was saved to the text files
+PASS  G14  Remove a student (demo mode skips the confirm)
+PASS  G15  Guided demo plays all steps on sample data
+PASS  G16  Demo reaches the last step and its exceptions were shown
+PASS  G17  Stop demo returns to the user's own data untouched
+
+17 passed, 0 failed

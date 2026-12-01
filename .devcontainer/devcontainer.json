@@ -1,0 +1,13 @@
+{
+  "name": "University Management System (Java 17 + desktop for the window)",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": { "version": "17" },
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": { "label": "Desktop for the window (password: vscode)", "onAutoForward": "notify" }
+  },
+  "postCreateCommand": "bash build.sh"
+}

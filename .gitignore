@@ -1,0 +1,11 @@
+out/
+dist/
+build/
+*.class
+.DS_Store
+# course deliverables stay off GitHub
+presentation/
+docs/report/
+docs/diagram/*.py
+docs/*.pdf
+docs/*.pptx
