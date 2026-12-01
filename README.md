@@ -8,7 +8,9 @@ A university office runs on records. This app keeps them in one place: register 
 
 ## Watch it in 30 seconds
 
-[▶ Watch the 30-second video (with sound)](docs/media/UMS-30s.mp4)
+Press play (turn the sound on):
+
+https://github.com/user-attachments/assets/fa8a94c8-2257-470a-9273-4a501f3fca56
 
 ## Download
 
