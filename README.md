@@ -6,11 +6,11 @@ A university office runs on records. This app keeps them in one place: register 
 
 ![Overview](docs/screenshots/01-overview.png)
 
-## Watch it in 30 seconds
+## Watch it in under a minute
 
 Press play (turn the sound on):
 
-https://github.com/user-attachments/assets/5ae24718-327b-4377-a57a-a37a0bd43d38
+https://github.com/user-attachments/assets/3b05421d-8150-43c5-86f5-c1b53c26f17f
 
 ## Download
 
